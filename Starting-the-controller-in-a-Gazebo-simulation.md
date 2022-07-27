@@ -15,7 +15,7 @@ Launch the TIAGo simulation:
 ```
 roslaunch tiago_gazebo tiago_gazebo.launch robot:=steel
 ```
-> Other options of robot simulation
+> :bulb: Other options of robot simulation
 > | Robot | Description |
 > | --- | --- |
 > | iron | arm:='false' |
