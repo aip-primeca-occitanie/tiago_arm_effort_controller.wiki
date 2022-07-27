@@ -12,7 +12,35 @@ This project is based upon [pal-robotics/gravity_compensation_controller_tutoria
 
 ### Package installation
 
-:construction: Work in progress :construction: 
+:construction: Work in progress :construction:
+
+- Install ROS::melodic
+- Create a catkin workspace dedicated to your TIAGo applications
+```
+mkdir -p ~/tiago_ws/src
+cd ~/tiago_ws && catkin_make # to init your workspace
+```
+- Clone the package in the `src` folder (here with SSH):
+```
+cd ~/tiago_ws/src
+git clone git@github.com:aip-primeca-occitanie/tiago_arm_effort_controller.git
+```
+- Clone the two dependencies:
+```
+cd ~/learning_ws/src
+git clone git@github.com:pal-robotics-forks/rbdl.git
+git clone git@github.com:pal-robotics/ddynamic_reconfigure.git
+```
+- Build the project:
+```
+cd ~/learning_ws
+catkin build
+```
+- Add the sourcing in your `.bashrc` to automate sourcing:
+```
+echo "source ~/learning_ws/devel/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
 
 ### Dependencies installation
 
@@ -21,7 +49,7 @@ Open the terminal in the `misc` folder of the tiago_arm_effort_controller and ru
 ### VMWare setup :magic_wand: 
 
 In case you are forced to install the TIAGo's development environment on a virtual machine.
-Before starting, you will need :
+Before starting, you will need:
 - VMWare Workstation Player ([link :fr:](https://www.vmware.com/fr/products/workstation-player/workstation-player-evaluation.html) / [link :gb:](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html))
 - a .iso file of the tiago development environment
 - at least 16Gb of ram
