@@ -20,7 +20,7 @@ Open the terminal in the `misc` folder of the tiago_arm_effort_controller and ru
 
 In case you are forced to install the TIAGo's development environment on a virtual machine.
 Before starting, you will need :
-- VMWare Workstation Player ([fr link :fr:](https://www.vmware.com/fr/products/workstation-player/workstation-player-evaluation.html)/[eng link :gb:](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html))
+- VMWare Workstation Player ([link :fr:](https://www.vmware.com/fr/products/workstation-player/workstation-player-evaluation.html) / [link :gb:](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html))
 - a .iso file of the tiago development environment
 - at least 16Gb of ram
 - a good chair and some :coffee: or :tea: 
