@@ -16,7 +16,7 @@ This project is based upon [pal-robotics/gravity_compensation_controller_tutoria
 
 Open the terminal in the `misc` folder of the tiago_arm_effort_controller and run the three scripts. To see if a script can be executed, check if the option `Allow executing file as program` is enabled in the file's parameters.
 
-### VMWare :magic_wand: 
+### VMWare setup :magic_wand: 
 
 In case you are forced to install the TIAGo's development environment on a virtual machine.
 Before starting, you will need :
