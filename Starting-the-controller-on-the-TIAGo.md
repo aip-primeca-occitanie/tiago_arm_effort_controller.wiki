@@ -8,10 +8,6 @@ Easier deploy:
 ```
 echo "alias deploy="rosrun pal_deploy deploy.py"" >> ~/.bashrc
 ```
-Automatic sourcing:
-```
-echo "source ~/tiago_ws/devel/setup.bash" >> ~/.bashrc
-```
 
 # Build (optional, debug only)
 
