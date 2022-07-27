@@ -34,4 +34,4 @@ Launch the tiago_arm_effort_controller:
 ```
 roslaunch tiago_arm_effort_controller tiago_arm_effort_controller.launch robot:=pal end_effector:=pal-gripper simulation:=true
 ```
-> :warning: The Gazebo simulation doesn't work very well with a force controller loaded. It should be used to check if your code is running well instead of realistically simulate the reality.
+> :warning: The Gazebo simulation doesn't work very well with a force controller loaded. It should be used to check if your code is running well instead of realistically simulate the reality !
