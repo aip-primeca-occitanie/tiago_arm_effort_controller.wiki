@@ -1,4 +1,5 @@
 :warning: `tiago_ws` must be replaced with the name of your catkin workspace :warning:
+
 :warning: `tiago-155c` must be adapted to correspond to your TIAGo :warning: 
 
 # QOL prerequisites
