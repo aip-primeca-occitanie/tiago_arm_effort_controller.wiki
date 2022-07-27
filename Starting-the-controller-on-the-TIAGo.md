@@ -13,7 +13,7 @@ Automatic sourcing:
 echo "source ~/tiago_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
-# Build (optional, for debug only)
+# Build (optional, debug only)
 
 In your catkin workspace:
 ```
