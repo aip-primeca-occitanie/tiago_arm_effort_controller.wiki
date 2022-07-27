@@ -1,6 +1,6 @@
 :warning: Adapt `tiago-155c` to your TIAGo's id :warning: 
 
-## ROS_INFO_STREAMS on the TIAGo:
+## ROS_INFO_STREAMS on the TIAGo
 
 ### `rosconsole`
 
