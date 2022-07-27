@@ -1,12 +1,5 @@
 :warning: `tiago_ws` must be replaced with the name of your catkin workspace :warning:
 
-# QOL prerequisites
-
-Automatic sourcing:
-```
-echo "source ~/tiago_ws/devel/setup.bash" >> ~/.bashrc
-```
-
 # Build
 
 In your catkin workspace:
