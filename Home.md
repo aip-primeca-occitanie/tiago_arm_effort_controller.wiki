@@ -12,8 +12,6 @@ This project is based upon [pal-robotics/gravity_compensation_controller_tutoria
 
 ### Package installation
 
-:construction: Work in progress :construction:
-
 - Install ROS::melodic
 - Create a catkin workspace dedicated to your TIAGo applications
 ```
