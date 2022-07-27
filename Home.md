@@ -14,7 +14,7 @@ This project is based upon [pal-robotics/gravity_compensation_controller_tutoria
 
 ### Dependencies installation
 
-### VMWare
+### VMWare :magic_wand: 
 
 In case you are forced to install the TIAGo's development environment on a virtual machine.
 Before starting, you will need :
