@@ -12,6 +12,8 @@ This project is based upon [pal-robotics/gravity_compensation_controller_tutoria
 
 ### Package installation
 
+:construction: Work in progress :construction: 
+
 ### Dependencies installation
 
 Open the terminal in the `misc` folder of the tiago_arm_effort_controller and run the three scripts. To see if a script can be executed, check if the option `Allow executing file as program` is enabled in the file's parameters.
@@ -53,7 +55,9 @@ sudo apt-get install open-vm-tools open-vm-tools-desktop
 ```
 then restart the VM.
 
-### Kernel recompilation :magic_wand: 
+### Kernel recompilation :magic_wand:
+
+:construction: Work in progress :construction: 
 
 ## Misc
 
