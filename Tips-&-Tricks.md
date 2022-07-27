@@ -32,4 +32,4 @@ Then on the development computer you will be able to share the TIAGo's roscore w
 export ROS_MASTER_URI=http://tiago-155c:11311
 roscore
 ```
-> :warning: since the roscore will be the one on the TIAGo, if you want to launch applications on the development computer (such as a Gazebo simulation), open a new terminal :warning: 
+> :bulb: since the roscore will be the one on the TIAGo, if you want to launch applications on the development computer (such as a Gazebo simulation), open a new terminal
