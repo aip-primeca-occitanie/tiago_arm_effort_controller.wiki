@@ -14,6 +14,8 @@ This project is based upon [pal-robotics/gravity_compensation_controller_tutoria
 
 ### Dependencies installation
 
+Open the terminal in the `misc` folder of the tiago_arm_effort_controller and run the three scripts. To see if a script can be executed, check if the option `Allow executing file as program` is enabled in the file's parameters.
+
 ### VMWare :magic_wand: 
 
 In case you are forced to install the TIAGo's development environment on a virtual machine.
@@ -21,7 +23,7 @@ Before starting, you will need :
 - VMWare Workstation Player ([fr link](https://www.vmware.com/fr/products/workstation-player/workstation-player-evaluation.html)/[eng link](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html))
 - a .iso file of the tiago development environment
 - at least 16Gb of ram
-- a good chair and some :coffee: / :tea: 
+- a good chair and some :coffee: or :tea: 
 
 First open VMWare Workstation Player (if you have trouble with access rights during the setup, run as administrator) and `Create a New Virtual Machine`:
 ```
