@@ -1,11 +1,14 @@
-[[Home]]
+# [[Home]]
 
-[[Starting the controller in a Gazebo simulation]]
+# Startup Instructions
 
-[[Starting the controller on the TIAGo]]
+## [[Starting the controller in a Gazebo simulation]]
+## [[Starting the controller on the TIAGo]]
 
-[[Installing a permanent new library on the TIAGo]]
+# Installation Instructions
 
-[[Tips & Tricks]]
+## [[Installing a permanent new library on the TIAGo]]
 
-[[Troubleshooting]]
+# [[Tips & Tricks]]
+
+# [[Troubleshooting]]
