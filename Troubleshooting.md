@@ -33,3 +33,7 @@ ssh pal@tiago-88c
 cd .ros/log/latest
 grep -r term_to_check *
 ```
+
+# Scripts
+
+running `./script.sh` or `bash script.sh` executes the script in a sub shell. To execute commands in the original shell use `. script.sh` instead ! (mandatory when using scripts redefining environment variables)
