@@ -6,6 +6,8 @@
 
 [[Installing a permanent new library on the TIAGo]]
 
+[[Generate Doxygen documentation]]
+
 [[Tips & Tricks]]
 
 [[Troubleshooting]]
