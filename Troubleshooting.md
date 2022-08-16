@@ -38,6 +38,6 @@ grep -r term_to_check *
 
 Running `./script.sh` or `bash script.sh` executes the script in a sub shell. To execute commands in the original shell use `. script.sh` instead ! (mandatory when using scripts redefining environment variables)
 
-# Plugin
+# Plugin (C++)
 
 Re-executing the controller without doing a `pal_restart_deployer` will keep all `static const` varables initalized to the first value !
